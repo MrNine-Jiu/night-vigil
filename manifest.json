@@ -1,0 +1,796 @@
+{
+  "release": "v1.0.0",
+  "assets": [
+    {
+      "id": "hd",
+      "name": "Night-Vigil-1080p.mp4",
+      "bytes": 45942338,
+      "sha256": "cc12c171caff247bf9b69cc5c94ae4778421360c5e94c00ed000e3105b1e0dd9",
+      "files": {
+        "石龙圣龛/E_神徽试映/成片/守夜_神徽_1080p.mp4": {
+          "bytes": 45942338,
+          "sha256": "cc12c171caff247bf9b69cc5c94ae4778421360c5e94c00ed000e3105b1e0dd9"
+        }
+      }
+    },
+    {
+      "id": "4k",
+      "name": "Night-Vigil-4K.mp4",
+      "bytes": 116814354,
+      "sha256": "f1dfcd26dc98cc013e5374b1c630d4e9d26756368c72a2ba8cac03246e413579",
+      "files": {
+        "石龙圣龛/E_神徽试映/成片/守夜_神徽_4K.mp4": {
+          "bytes": 116814354,
+          "sha256": "f1dfcd26dc98cc013e5374b1c630d4e9d26756368c72a2ba8cac03246e413579"
+        }
+      }
+    },
+    {
+      "id": "main",
+      "name": "Night-Vigil.blend",
+      "bytes": 438031614,
+      "sha256": "bc600596ea6a1ae8e4dfd22f81beca6566c51dd0898e7c4cf843e82c864b3bbe",
+      "files": {
+        "石龙圣龛/E_神徽试映/守夜_E_GPT神徽_五镜.blend": {
+          "bytes": 438031614,
+          "sha256": "bc600596ea6a1ae8e4dfd22f81beca6566c51dd0898e7c4cf843e82c864b3bbe"
+        }
+      }
+    },
+    {
+      "id": "scene",
+      "name": "Night-Vigil-Scene.zip",
+      "bytes": 151180805,
+      "sha256": "4cf2f91317358d0b566ed24d9639e423de2ba3620bb4931d7483cea7ae25238e",
+      "files": {
+        "README.md": {
+          "bytes": 3976,
+          "sha256": "fd232f56fa573eaf678ec5435dcfde9a37c1e7721a3b3076d3db5c33df9b3085",
+          "edition": "edition/guide.md.in"
+        },
+        "石龙圣龛/E_神徽试映/后期/finish.py": {
+          "bytes": 13788,
+          "sha256": "d54a61f7d2a2d4911c526784229a8daeca5a2f5c3e61b6170f815066f827d7c6"
+        },
+        "石龙圣龛/E_神徽试映/后期/placement_uhd.json": {
+          "bytes": 90751,
+          "sha256": "5200002efe38001370fffb71c91d76f0713f81c15f42a51ab30b5468e0b39a34"
+        },
+        "石龙圣龛/E_神徽试映/成片/剪辑母版/守夜_镜头时间表.txt": {
+          "bytes": 901,
+          "sha256": "db8e1ca53766a151058e8d6c353d63bfdf0f8f0f295de8381dc5c8ec767f7fc9",
+          "edition": "edition/shots.txt"
+        },
+        "石龙圣龛/E_神徽试映/预览/04_神徽_发饰细节.png": {
+          "bytes": 7614888,
+          "sha256": "61678ebb6bf0f6aeba04871757916e7889e9b25ec943a9402ea2b275f84f5dd3"
+        },
+        "石龙圣龛/E_神徽试映/预览/05_神徽_侧面细节.png": {
+          "bytes": 7565430,
+          "sha256": "ebab050795ac9daf5cd64789d5e2f028abda2170aa20fbc8adf8b0a6d6b9be63"
+        },
+        "石龙圣龛/E_神徽试映/预览/守夜_动态与眉眼对照.html": {
+          "bytes": 13161,
+          "sha256": "55db7f7a890a26625ab0069efbf10db5fd918f1ec73d50e0603f8e99046f3a66",
+          "edition": "edition/screening.html.in"
+        },
+        "石龙圣龛/场景设计_E/01_E_王座空景.png": {
+          "bytes": 2465982,
+          "sha256": "1f95208c011f1b7705cf03c00bc1614299ad331e9614a6ce371d6ff0fe8e3f72"
+        },
+        "石龙圣龛/场景设计_E/02_E_王座厅空间结构.png": {
+          "bytes": 3133275,
+          "sha256": "ee6cfe1d193f3d0d884aa580fccf0a2e01963fd9d9123b669a37dc233def3340"
+        },
+        "石龙圣龛/场景设计_E/03_E_王座区资产落位.png": {
+          "bytes": 2398874,
+          "sha256": "d8838579b3aa63f8517a09216f14e7c478c7f39fcd48f2dac5267bea60ad5c3d"
+        },
+        "石龙圣龛/场景设计_E/04_E_王座厅_场景白模.blend": {
+          "bytes": 33255466,
+          "sha256": "00c85766df49d2ed5d15cbd788817295638fde4020d6f0c171ed5616686fad1f"
+        },
+        "石龙圣龛/场景设计_E/E_场景结构图册.pdf": {
+          "bytes": 10371487,
+          "sha256": "33794df89e13df5d66d324adc41b90054ee90fee443e4b8e64561ee531946cb6"
+        },
+        "石龙圣龛/场景设计_E/制图/02_E_王座厅空间结构.svg": {
+          "bytes": 7191802,
+          "sha256": "24718f1239ae0f5619436c1f8db2d9aea3aa6819e1a1295304305df38b5c29da"
+        },
+        "石龙圣龛/场景设计_E/制图/03_E_王座区资产落位.svg": {
+          "bytes": 4662043,
+          "sha256": "b771dbfeeb4a4c1e1587011d6a75534028376e55f89c0a46e899604526cbab25"
+        },
+        "石龙圣龛/场景设计_E/制图/空景生成提示词.txt": {
+          "bytes": 3190,
+          "sha256": "6dd49e9c9d0534d0e691b51cdf06c0eb1ca7f75e145227a4d05fc3e56f3fc1aa"
+        },
+        "石龙圣龛/场景设计_E/制图/空间坐标.csv": {
+          "bytes": 851,
+          "sha256": "0588dc48dd2028290df485acedca5cf65ccc7dd9b0ae6a9e9892c567316d00a1"
+        },
+        "石龙圣龛/资产/Tripo任务索引.json": {
+          "bytes": 580,
+          "sha256": "7530f96c3c699aa607fffb9a6f771e75ecfbf901264649b8ad89563a90f5c0f8"
+        },
+        "石龙圣龛/资产/原始高模/censer.glb": {
+          "bytes": 19296040,
+          "sha256": "f459c5d71641f446cc7ae0e4ca02976b9dc47f923fdfdec9867a05d59b763872"
+        },
+        "石龙圣龛/资产/原始高模/pier.glb": {
+          "bytes": 24052872,
+          "sha256": "9f3587cc3f27cc6e17bab691d96fec40807d8031d05177a60276c9ce6555d6d1"
+        },
+        "石龙圣龛/资产/原始高模/reredos.glb": {
+          "bytes": 25174064,
+          "sha256": "b0babc95c964f6107f919a0cd978537a0a6ee53a9101917a040d9959e3b55e7e"
+        },
+        "石龙圣龛/资产/建模参考/censer.png": {
+          "bytes": 1789238,
+          "sha256": "7a6e7f086bbed19328db505bbebb34e1b990f7ac4c0acfad1eaed729b009a499"
+        },
+        "石龙圣龛/资产/建模参考/E_石龙圣龛.png": {
+          "bytes": 2648020,
+          "sha256": "0ee5e0bf2a383d1ca823658c55bb45946b08c4231add8772bb2fc2f89a77f6c9"
+        },
+        "石龙圣龛/资产/建模参考/F_姿态红线.png": {
+          "bytes": 1600618,
+          "sha256": "da99520ba49bdfbc0509d37a24d4383dc851b68225dda8b9fadb1d5273476728"
+        },
+        "石龙圣龛/资产/建模参考/G_脊背与翼弧.png": {
+          "bytes": 1609387,
+          "sha256": "46e3ef0ec05a2ba8e447cd0786bea57c3dc146157a0ea3d33ddae09f1682ba6d"
+        },
+        "石龙圣龛/资产/建模参考/pier.png": {
+          "bytes": 2454363,
+          "sha256": "c1fd8ac6fe8580fa5c97b36eb73d277451ae2c2917c85a30cefd53947bfe5357"
+        },
+        "石龙圣龛/资产/建模参考/queen.png": {
+          "bytes": 2119076,
+          "sha256": "c51c5610a00912c0b1f36ec57d05d24c45ba16e116c82f2f6c2864f8322e7c72"
+        },
+        "石龙圣龛/资产/建模参考/reredos.png": {
+          "bytes": 2208039,
+          "sha256": "092955240e370eaa0af502ac4a7161fcdf84fd9ef7479bee9f44bfd77ebeac93"
+        },
+        "石龙圣龛/资产/建模参考/参考图与生成提示.md": {
+          "bytes": 10000,
+          "sha256": "3ef620d688c0bc0077b2885fae5fabcc3b2c2257c9bfa7c9a22f7cf6e1e3008c"
+        }
+      }
+    },
+    {
+      "id": "heroine",
+      "name": "Night-Vigil-Heroine.zip",
+      "bytes": 298615194,
+      "sha256": "62fc7f3a86a801637f34887e7fcf475cd526556673f605634d171659b60eaef8",
+      "files": {
+        "石龙圣龛/E_神徽试映/部件/GPT神徽_金结与垂链.blend": {
+          "bytes": 760613,
+          "sha256": "011928f3291bbb3e4ff33663465ed71f6e2398e05170b8816c1ab491e78c17e4"
+        },
+        "石龙圣龛/人物设定_E/01_E_龙娘_站姿全身三视图.png": {
+          "bytes": 2227174,
+          "sha256": "3041661fa4eb6e6d80f306572df8f1ac80d95d9bcd53c8b119d264b99bc92f85"
+        },
+        "石龙圣龛/人物设定_E/02_E_龙娘_面部特写.png": {
+          "bytes": 2473418,
+          "sha256": "24c2dbff5578538a2caef079c97d3c20ab19899466aefabfb2169e6e5fd7ad44"
+        },
+        "石龙圣龛/人物设定_E/03_E_龙娘_王座坐姿三视图.png": {
+          "bytes": 2367251,
+          "sha256": "283d288eaedbc1c0bce3e703a2ee7d6aa3653f23fabc81330df435e26475b255"
+        },
+        "石龙圣龛/人物设定_E/04_E_龙娘_大字站姿三视图.png": {
+          "bytes": 2286258,
+          "sha256": "9d88a5d0c0d1d1b1b9d7302e6dbe6a158ebed31895bb7fa393b2b502669e0951"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/01_站姿/01_龙娘_站姿_正面.png": {
+          "bytes": 745319,
+          "sha256": "6717dc22a2ec55f97e63b127eb08dc140d7a9160f45a88de2328b3870de5a1cc"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/01_站姿/02_龙娘_站姿_侧面.png": {
+          "bytes": 588896,
+          "sha256": "62cd124a0ef12321465192d66c94957ae4feb3579da7399f2dc8b3d52e2fd81a"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/01_站姿/03_龙娘_站姿_背面.png": {
+          "bytes": 705461,
+          "sha256": "65e6f3cf74ad7e90c93771b97fbc95137cb47da61879bc556b1fd97d8ff8f0a2"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/02_坐姿/01_龙娘_坐姿_正面.png": {
+          "bytes": 774266,
+          "sha256": "1b31a293c7a66425bee7315ec5ca5873413e03f2f1ffd58c37256a19c461ce3a"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/02_坐姿/02_龙娘_坐姿_侧面.png": {
+          "bytes": 636368,
+          "sha256": "7aee5a92efbf2f7dfd3c6af60ed4d68d3106aba94afda416c58e6cee7f970d3a"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/02_坐姿/03_龙娘_坐姿_背面.png": {
+          "bytes": 731017,
+          "sha256": "cc43fa8aa9116f209881bad334584b55e7a2b37a70e88ffb95af36174ff4ccdd"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/03_大字站姿/01_龙娘_大字站姿_正面.png": {
+          "bytes": 807439,
+          "sha256": "f8a42cac2292c7b2d03d82187c3ea833cb6bfe48d81072d6ac525921bb83b5c5"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/03_大字站姿/02_龙娘_大字站姿_侧面.png": {
+          "bytes": 478281,
+          "sha256": "32201ff02870362811c8eb09da6c60fb3acd5dd2b1419f08a4854e87b7a5057c"
+        },
+        "石龙圣龛/人物设定_E/三视图_单人版/03_大字站姿/03_龙娘_大字站姿_背面.png": {
+          "bytes": 796166,
+          "sha256": "f88a692dd902e3ba33412c4fc1a55e4a3d72c832b9607863116a6bc0c1fc29e2"
+        },
+        "石龙圣龛/人物设定_E/角色设定提示词.txt": {
+          "bytes": 18430,
+          "sha256": "913c072028bb66897d20bda6d2cdfae8cfeb124c3539dcfd366feacd4ea0cb42"
+        },
+        "石龙圣龛/人物设定_E/面部特写_单人版/01_龙娘_面部特写_正面.png": {
+          "bytes": 1129758,
+          "sha256": "f7bf757582fa7001f5ce5c232178612f4682ec5eff36fa556aab814bb88cff9e"
+        },
+        "石龙圣龛/人物设定_E/面部特写_单人版/02_龙娘_面部特写_仰头抬眸.png": {
+          "bytes": 1101894,
+          "sha256": "d74c296471d4979265d1f5d31d84943cfce1f875379fc4f65765070eba42a0da"
+        },
+        "石龙圣龛/龙娘角色_E/Tripo原件/figure.fbx": {
+          "bytes": 4958684,
+          "sha256": "ece59c75dfb3a2de7fb9ccf7fe7e2c22d39f6f8be0b1707ccbff35d2cf7c0af2"
+        },
+        "石龙圣龛/龙娘角色_E/Tripo原件/portrait.fbx": {
+          "bytes": 143361900,
+          "sha256": "04babc1f91caa7382108befcc4cf5487805a2b339cc2314286859a0050a8b4a2"
+        },
+        "石龙圣龛/龙娘角色_E/Tripo原件/split.fbx": {
+          "bytes": 7334764,
+          "sha256": "58a53c12e9aad4d1ffa10ca5ef06ae128ce3bb07dbe187cf0b6cf01693f207a8"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/figure_BaseColor_4K.jpg": {
+          "bytes": 1102045,
+          "sha256": "4f237e4458b958224106f28b3c08f9c330ba911ddcacb35e2704fb20ab4561c2"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/figure_Metallic_4K.jpg": {
+          "bytes": 528666,
+          "sha256": "61cd09bd2697fca2a9d65064981175df14892c2cca5b04f4eb06954c5a2a83a4"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/figure_Normal_4K.jpg": {
+          "bytes": 1113682,
+          "sha256": "859c6af5e6a193290433b0520455cad2215e27a5a572b3e0d179ec0238e715e8"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/figure_Roughness_4K.jpg": {
+          "bytes": 621494,
+          "sha256": "aa72ef26850fe17e70a89edfdcaec2cf928f4aeda593f51ed706bbce79b0c305"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/iris_detail.png": {
+          "bytes": 218343,
+          "sha256": "fab28bf224e6f3ca89f6b57c9353681735edc3157842a78c4bd7904aae43900d"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/portrait_BaseColor_4K.jpg": {
+          "bytes": 3545992,
+          "sha256": "a997e66d8fe2ba2c3b1983c86e8b2acd725876e8c9a461728217afa9057b1a7b"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/portrait_Metallic_4K.jpg": {
+          "bytes": 2316375,
+          "sha256": "aa746027e3ab30d1b29d0eb41e413697847114bedcd9a29b761bb0ae2cddf32a"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/portrait_Normal_4K.jpg": {
+          "bytes": 1347858,
+          "sha256": "2e7c7ac30d0c1510e1c5934089b8b7efc0ece6727bddd3704787be27c149055e"
+        },
+        "石龙圣龛/龙娘角色_E/贴图/portrait_Roughness_4K.jpg": {
+          "bytes": 2025412,
+          "sha256": "cad986f2a8d22826287ab32f701346b6d26facd44f13edaea10f828eadfee347"
+        },
+        "石龙圣龛/龙娘角色_E/资产说明.md": {
+          "bytes": 1689,
+          "sha256": "79242cf1c7ef2af9eb87923bbb893ff64186a652013f990b531d96fbc2c56dca"
+        },
+        "石龙圣龛/龙娘角色_E/龙娘_E_独立角色.blend": {
+          "bytes": 122250457,
+          "sha256": "c37e527c3550bed0d34a45dd579917a6f2b57acdde4262c30a167a65a31af36a"
+        }
+      }
+    },
+    {
+      "id": "groom",
+      "name": "Night-Vigil-Groom.zip",
+      "bytes": 370683662,
+      "sha256": "9e1d14544549aee7a9922c8980a7e7983ded802a20d2724b91b6db20f60f164c",
+      "files": {
+        "石龙圣龛/合镜动画_E/银发Groom/E_SilverHair_P2.fbx": {
+          "bytes": 992780,
+          "sha256": "543e0dacd35c23b308f8087641017e670a0b466178fa653e7646eb641bc2d01c"
+        },
+        "石龙圣龛/合镜动画_E/银发Groom/E_银发_Groom_全发丝动画.blend": {
+          "bytes": 233125178,
+          "sha256": "e5a8b67a009374c385ff8eb74dbcabcd7110de4b23e3000b687e8bd466499a40"
+        },
+        "石龙圣龛/合镜动画_E/银发Groom/E_银发_Groom_纯曲线.blend": {
+          "bytes": 129255411,
+          "sha256": "692ae0e1118ff6af11da50771bb49278c0b92376b60e1f11f5b7787b39c393cb"
+        },
+        "石龙圣龛/合镜动画_E/银发Groom/E_银发_P2_导模与发流.blend": {
+          "bytes": 1767721,
+          "sha256": "33fcf0fec3e85ec40640140d9211ff3e584a9607b677a6d61d3262c336071792"
+        },
+        "石龙圣龛/合镜动画_E/银发Groom/发型三视图/01_银发_正面.png": {
+          "bytes": 1936210,
+          "sha256": "d51cbafccc8066a8ba1c536d647f063408c201592fc65b859fd8837d44abef40"
+        },
+        "石龙圣龛/合镜动画_E/银发Groom/发型三视图/02_银发_左侧.png": {
+          "bytes": 1785083,
+          "sha256": "4ee1107e26fdb623a087b63e66e3eb46e58035d5617f000127a6e4b15b1ea149"
+        },
+        "石龙圣龛/合镜动画_E/银发Groom/发型三视图/03_银发_背面.png": {
+          "bytes": 1869587,
+          "sha256": "1717cd38ff3b848986071f126a54eb470fd6857c092c3b7579e95f53c3e8862f"
+        }
+      }
+    },
+    {
+      "id": "dragon",
+      "name": "Night-Vigil-Dragon.zip",
+      "bytes": 275175743,
+      "sha256": "4abab644e15f8637c72f742154cf355d435346acce27d7d5821fce440340d70a",
+      "files": {
+        "石龙圣龛/巨龙动作_E/守夜巨龙_E_骨骼与动作.blend": {
+          "bytes": 84495107,
+          "sha256": "40f749269fe8b0a456ed0b4c4b9888ede507af8ce043343ee0a6b2fa358c5f73"
+        },
+        "石龙圣龛/巨龙动作_E/预览与绑定说明.md": {
+          "bytes": 2483,
+          "sha256": "6da993de2dbf058cf816bb794b70eee29de89990fdfb0065d058612895ff96ef"
+        },
+        "石龙圣龛/巨龙资产_E/分件设计/01_巨龙分件图.png": {
+          "bytes": 1753641,
+          "sha256": "53027b9756ef28aa1cb8223acc86c7705245458a76b80976cc766f6562e13343"
+        },
+        "石龙圣龛/巨龙资产_E/分件设计/02_正面落位图.png": {
+          "bytes": 1656767,
+          "sha256": "53e66ec1bb3462adec35c29c89b90c105f1c9d47bda0df5fbd661b062d7b5c6d"
+        },
+        "石龙圣龛/巨龙资产_E/分件设计/03_背部衔接图.png": {
+          "bytes": 1519256,
+          "sha256": "3b8d26e720f391f68312398dbaa197eacd3b0ca2fd6ddc362ef32280f0f0e0d1"
+        },
+        "石龙圣龛/巨龙资产_E/分件设计/分件计划.md": {
+          "bytes": 5000,
+          "sha256": "98b4dfd91aaf85d277538bda1b14d4cdec27705c2be582aec94af8e94e34c012"
+        },
+        "石龙圣龛/巨龙资产_E/原始资产/B02.fbx": {
+          "bytes": 4923324,
+          "sha256": "3aeeaf659977a877c44be33624f16c2a397746d053407ec2d84320c67502af1f"
+        },
+        "石龙圣龛/巨龙资产_E/原始资产/H01.fbx": {
+          "bytes": 5329804,
+          "sha256": "e4846b3365ece4f2202a71454b91099b3ce59b8d59dfeca3a0a31c42c6d31c93"
+        },
+        "石龙圣龛/巨龙资产_E/原始资产/P01.fbx": {
+          "bytes": 5162572,
+          "sha256": "7e77b9ebc27289510b46191a06dc6f0378be5cc816de57bd1fa1b1aa600d695c"
+        },
+        "石龙圣龛/巨龙资产_E/原始资产/Tripo_来源.csv": {
+          "bytes": 658,
+          "sha256": "fe2fa88bd51203e972026a09a22a6c3dab605510683c7fbfd805cc36538ea025"
+        },
+        "石龙圣龛/巨龙资产_E/原始资产/W02.fbx": {
+          "bytes": 8794652,
+          "sha256": "a4c5254507194c418574dd0328345d9343ebfd5e02676bb0b7f158c3ef48f584"
+        },
+        "石龙圣龛/巨龙资产_E/守夜巨龙_E_独立资产.blend": {
+          "bytes": 79806334,
+          "sha256": "f294749310436c05deecefa4cedf377ad42752c59f93f895267ff1b3aed294ac"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/01_Torso/01_Torso_BaseColor.jpg": {
+          "bytes": 1219398,
+          "sha256": "546ceea09dc6ca99615b0b4d75985ab22c313b3d798e008481dd15b6d19873c0"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/01_Torso/01_Torso_Metallic.jpg": {
+          "bytes": 412786,
+          "sha256": "940403390b09a6f3696cf06db1aa6b2e4eda37e9a39e286ff7781f49a1252b25"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/01_Torso/01_Torso_Normal.jpg": {
+          "bytes": 1096504,
+          "sha256": "b89dc9cfbf7a67d82688de0301c66fecceff941e782604dc6698c244a272a6e4"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/01_Torso/01_Torso_Roughness.jpg": {
+          "bytes": 532748,
+          "sha256": "d755853ed360f847b6bd373563048d4b12aabd6ce22c000132ed64e87c97c557"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/02_Head/02_Head_BaseColor.jpg": {
+          "bytes": 1298395,
+          "sha256": "281565c1184a107be50c76a636e78573f4f54b83b7bec75cab47384361486797"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/02_Head/02_Head_Metallic.jpg": {
+          "bytes": 453406,
+          "sha256": "9b5c1418fbf21a52b1455af36c35c41b416339b92d9a92bae18c4927f315e035"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/02_Head/02_Head_Normal.jpg": {
+          "bytes": 1183449,
+          "sha256": "1be89d50587c66b03e4b602300db77cb6521a66c9ec68593faf27ed4ffef6fda"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/02_Head/02_Head_Roughness.jpg": {
+          "bytes": 862759,
+          "sha256": "d55c700617742af0de9bc7ff6db854c70e082ddab0d86c307dcc21351328c7a9"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/03_Claws/03_Claws_BaseColor.jpg": {
+          "bytes": 1077050,
+          "sha256": "8430360dba7de415a8cb524b27c9c9d208bb92f4b864ed2cf980080d21a5e77b"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/03_Claws/03_Claws_Metallic.jpg": {
+          "bytes": 473368,
+          "sha256": "5ad07720aeb737c45e2008238ff101671e59ea2583f8e491d726aa0a4c2dc9c1"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/03_Claws/03_Claws_Normal.jpg": {
+          "bytes": 1270574,
+          "sha256": "a9b48ce905d41dd45a6bd14a02eeeb9028bdbe20ca23e1455cc790d02b16aa16"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/03_Claws/03_Claws_Roughness.jpg": {
+          "bytes": 647406,
+          "sha256": "1d390f08a02880e368d70ebd18bf6849eebf11b6de78f1d19cfb063a30f150e4"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/04_Wing/04_Wing_BaseColor.jpg": {
+          "bytes": 2739105,
+          "sha256": "3372936f382d1cf0726a9e7dbe66d0f2a5c134ac5f93468d019ae8d57f6b9b7c"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/04_Wing/04_Wing_Metallic.jpg": {
+          "bytes": 1695052,
+          "sha256": "20049e0707e2fe247d1c190440d66318d4c01bdc8583341512d2da0e8f704dbb"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/04_Wing/04_Wing_Normal.jpg": {
+          "bytes": 1300134,
+          "sha256": "3287e15c4bc9712574c7a4a9d16150842d97e5cebb4788232275484eb6f5ec3c"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/04_Wing/04_Wing_Roughness.jpg": {
+          "bytes": 1549828,
+          "sha256": "47839afc64698498cac5580fe0c7038e20d9c8e9a3a9805aa50297fb6814d141"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/05_Membrane/05_Membrane_BaseColor.png": {
+          "bytes": 15097816,
+          "sha256": "37c82be62f3985884ab92d08b1006f3defbedabddce07b5bdcce2bf5c0ca3623"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/05_Membrane/05_Membrane_Metallic.png": {
+          "bytes": 16353,
+          "sha256": "98a02e037b6c601567212b2c1c2c8d50008f2c30446897060b4ad4704fb0e8cc"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/05_Membrane/05_Membrane_Normal.png": {
+          "bytes": 18723890,
+          "sha256": "01a34fc012e2af753d365345a2039cefbf38dfbe6b7b878ce2c179d31774dac2"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/05_Membrane/05_Membrane_Roughness.png": {
+          "bytes": 8740319,
+          "sha256": "5aacedb1a379bfac2db3c54539ae5730aac0ad5fd2f89708106a0dfe9963e10e"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/05_Membrane/05_Membrane_Translucency.png": {
+          "bytes": 5279670,
+          "sha256": "d6a76e90f977e6b93deb1fbe0d4fd6fc6b6954c4c8b12adc58872755f0f02c7d"
+        },
+        "石龙圣龛/巨龙资产_E/资产说明.md": {
+          "bytes": 5165,
+          "sha256": "32551cd40dcaf87dea350ba2284ce8ea0e7fcdeb3d0136bff16edd72dd3748c6"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/01_back.png": {
+          "bytes": 1704124,
+          "sha256": "2ca64958a6c12c44fd8a7cee2393d258640e359dd6b65b31d82834723a2386c9"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/01_front.png": {
+          "bytes": 1852098,
+          "sha256": "1417bfef0a1f4de3d98f7eedfab5a35cb711f5adf59be6cce52fa369fa3fd84c"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/01_side.png": {
+          "bytes": 1923003,
+          "sha256": "9085a3b08603da31b1e32e44f2d9c3e1cdc772e4ff087991680519f3bc81d4e9"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/B01_front.png": {
+          "bytes": 1983922,
+          "sha256": "22c6ff4832b8c7039fdd702dc95412ed1248f112e3bf254f73f8c2c5497b77b1"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/B02_back.png": {
+          "bytes": 1708314,
+          "sha256": "0fdbe8edadeffa2beca0ff04cc4839c27a216d935f633cf6c6992b2a6a570633"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/B02_side.png": {
+          "bytes": 1971033,
+          "sha256": "d7f2e02ce5a3b9518c2c65f0cb2c568b0e0c1dc06e885f455d7ea733cf23f05b"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/H01_head.png": {
+          "bytes": 1943176,
+          "sha256": "1446ebdb5def3e948e6f5c608176dc595173fe19c7cef50e15a82787842692e5"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/P01_paw.png": {
+          "bytes": 2013331,
+          "sha256": "5707cf108b728d32edb4b792ca943119bfcb77868969d6d410e8eb2d944e20ce"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/W01_main.png": {
+          "bytes": 1683192,
+          "sha256": "abe7e5bca98e35831cb3abd4c871e42d03397fa95a37ea3bd19ec4e526d55b3a"
+        },
+        "石龙圣龛/巨龙资产_E/造型输入/提示词.md": {
+          "bytes": 11633,
+          "sha256": "b5f219499eee712c5e69b9ec476a93ef1b597b9f409ccab2586cc29c8ff8213d"
+        }
+      }
+    },
+    {
+      "id": "udim",
+      "name": "Night-Vigil-UDIM.zip",
+      "bytes": 362108494,
+      "sha256": "f5aeaea25be7c1315a82643f75e0ac4ecd03ca2d45d2be4061ec958789f747e9",
+      "files": {
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1001.png": {
+          "bytes": 6058500,
+          "sha256": "bdb9a11a0f6159635662e43101a3513fcfc0f8d64ea8a7318ef600e5dcfc6f03"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1001.svg": {
+          "bytes": 1587981,
+          "sha256": "84e1a970911f6033cf583e0d9facf3ab3cf674dc79d207eeb1809ce4089a2278"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1002.png": {
+          "bytes": 6570791,
+          "sha256": "f1847a64e33450bb46515cb68b02e88427c49d7b531c7a26003c95f83bef24c7"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1002.svg": {
+          "bytes": 2248280,
+          "sha256": "9a233e2cafaa6114648af6c20c4156bc318a3e101ae74ddf59474e2484413dc8"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1003.png": {
+          "bytes": 6551637,
+          "sha256": "28d31e370870a54603582bf2ef9092ecf4a1da750422cdfae789ae20418cd3d6"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1003.svg": {
+          "bytes": 2230280,
+          "sha256": "3db7dca99b067991ec64b865aa370ead4dbd080a7fb494c451d9da5e8666a7d9"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1004.png": {
+          "bytes": 6479481,
+          "sha256": "9b70450a548523e364c7bd9651732204b0d878eb536cc9d2b045f175d34bc2cf"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1004.svg": {
+          "bytes": 2220578,
+          "sha256": "1896f701179897ae8bb3e16761d1d23e6386afef1f6b24f0fb45487b0b4f0339"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1005.png": {
+          "bytes": 7664677,
+          "sha256": "95e96258735ecdc6b8c8acbda9e3dc9da0114aea7f56868ba15c7765d30c7940"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1005.svg": {
+          "bytes": 2344520,
+          "sha256": "7bf4a725a179827359f0bfa474b747c6282e86bf06654ce8217e6ac9f84d88a8"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1006.png": {
+          "bytes": 7793261,
+          "sha256": "ba31d4829c6607d3d3a944bf7d32fb1d9290fc188a2eff4fde3a773f1a6ca141"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1006.svg": {
+          "bytes": 2338599,
+          "sha256": "c2738293c9e5fdeefa12fa29cb0f3b8625ff77d9dc9e5e3cb6a402f1001dee0b"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1007.png": {
+          "bytes": 1007350,
+          "sha256": "82e183c30bcb3892a67c92b357ff544ddeaaf611024e66dead4a607125cf1195"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1007.svg": {
+          "bytes": 1301025,
+          "sha256": "c071d0caa834dab67b2a60f809d83754db1bbece76495d046c746dc151f1a656"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1008.png": {
+          "bytes": 996852,
+          "sha256": "7a4a7818a4303e9bf48e2dd5b3de817ebcb529302cc3a932e37984999c129c49"
+        },
+        "石龙圣龛/巨龙资产_E/UV/UV_Repaint.1008.svg": {
+          "bytes": 1296029,
+          "sha256": "99539535e7f68d24b7212cd559f2f3f80f390c8e810257dd45c9c7586474aea6"
+        },
+        "石龙圣龛/巨龙资产_E/UV/分色索引.csv": {
+          "bytes": 1713,
+          "sha256": "454d2cd4870394e6d9e4e1d24131900d5f7e69a0f3fb3de89bb14ebaada03ec1"
+        },
+        "石龙圣龛/巨龙资产_E/UV/部件清单.csv": {
+          "bytes": 2493,
+          "sha256": "64406552f3028ccff0a145f6ac1e5d51b90d7ad4d4e0544edde2184d10af3f15"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1001.png": {
+          "bytes": 11452724,
+          "sha256": "ee3fa4ce347509a3d70e311be97e3bd53181e78127b748bc9aa2fb7ffa2dafcd"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1002.png": {
+          "bytes": 12196562,
+          "sha256": "06e8165e627d81cdf0cee45d50431ea55f54fd3a67995a54691f4c47a33775a8"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1003.png": {
+          "bytes": 11395903,
+          "sha256": "a46d9a98fc6600930524cc518fd3372dbb0a873507b9b9399f04a8d93aaf8a77"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1004.png": {
+          "bytes": 11235050,
+          "sha256": "207512ba0bb371ecdd0c400b2aa9a5d6d14bc51c243d8d526f6f34f7accdedb9"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1005.png": {
+          "bytes": 11597539,
+          "sha256": "023be12c219c90709af0d9989af80b8fa52ad4585770ae434cedd3f82b695543"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1006.png": {
+          "bytes": 11650514,
+          "sha256": "efdbae8bdc3d4943ee2e2468be014944ca5ee85f2a76bd97836fb3bd6ce791e3"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1007.png": {
+          "bytes": 17423380,
+          "sha256": "5851878deb786080595a7442887738f9372068297b5aaea0566063d1e82bd551"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_BaseColor.1008.png": {
+          "bytes": 17421082,
+          "sha256": "e8e2e041af0e91ac595018c2214256d54c6774cb912d640dd2dd4b16c6bd4dcf"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1001.png": {
+          "bytes": 650553,
+          "sha256": "52a4a0f55e036027be85bce05b872b96cc112348b196f7f42a2ee6ecfff003c8"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1002.png": {
+          "bytes": 738225,
+          "sha256": "3a522959b3214c69ec3cb092f3ada6ec7c6b4608a9ab42e427e070d3834940b2"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1003.png": {
+          "bytes": 746234,
+          "sha256": "536bbf0f1fa1972e3b874c3e57635a46f7eb8f2c351aeba5b9b9d54036c184f4"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1004.png": {
+          "bytes": 748860,
+          "sha256": "ed34e359492082c184821dbb8c3e6877ef3b6f26ce9930faaa3d2ccfc4d1e6ac"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1005.png": {
+          "bytes": 432545,
+          "sha256": "ea8bcb0306dea4bd989e4416e21ba6407e496a224116176a387dad4e8b8fc00d"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1006.png": {
+          "bytes": 437586,
+          "sha256": "b4696b93185cdc4afc99c7b336355e78b8155a7bb9dfa52c55f6be3ed85244d9"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1007.png": {
+          "bytes": 233839,
+          "sha256": "1fa639f64284387c27c27c0c6049e041840010c8dc6657117fba37614893224f"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_ID.1008.png": {
+          "bytes": 234319,
+          "sha256": "a0426220c182905a220f363526c749f036b70435568dd91dac09b83e8445af04"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1001.png": {
+          "bytes": 4180363,
+          "sha256": "96f10030359d6c86fefa7ad273bd2ea9770f85a8c960fe5b0039666ca662a0ff"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1002.png": {
+          "bytes": 5697325,
+          "sha256": "ad48641d4ef9db1f660066542f98223bc98df376dea96ffb298126aa55a43761"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1003.png": {
+          "bytes": 5107302,
+          "sha256": "368ab96d86083a95012aa9fd57cef70b415fd958d48f75aaca63f9006c440893"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1004.png": {
+          "bytes": 5119335,
+          "sha256": "cb4834b45c38d9b6c5c4ed58c79c302510090fa4766b770405ba3a0df087c669"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1005.png": {
+          "bytes": 5263234,
+          "sha256": "57a3cd2f875522ad7198c0a7fad6770002b7813bb10c4ca66ac2770f519de66d"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1006.png": {
+          "bytes": 5264331,
+          "sha256": "1856c137eccc8ad9b3882175f9e5ccc01c6585149a110f63c04bbb92931b6693"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1007.png": {
+          "bytes": 17946576,
+          "sha256": "ca0c1bf3aa63a0b68e47edb5073e85397232d57330ee759664e470ecf2b75e4c"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Masks.1008.png": {
+          "bytes": 17234248,
+          "sha256": "6a70adfc2cefca9cce7204a7adb5f9455e9b8880606852c85e8e674e1a9866cc"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1001.png": {
+          "bytes": 13194271,
+          "sha256": "da0748069cd35f401d6f681de39db331a4e7e10081a302756ad1023722232854"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1002.png": {
+          "bytes": 11015993,
+          "sha256": "44893751728d049042cca58e58e69c343b4f8f9e5fc41d15a07345b31283bb65"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1003.png": {
+          "bytes": 11267005,
+          "sha256": "861972c3da6040f58069d4d4cc6e614372a523d60cd0de075f21a446a28f4af3"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1004.png": {
+          "bytes": 10934395,
+          "sha256": "484652c8ccc149cea08e02736238f1408149d4fc96b20d32997529aba36cce0b"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1005.png": {
+          "bytes": 11339578,
+          "sha256": "9a315a0f40ddc7cecb5e686c378a4f9f7f6695f8da6cd685ea097bb1a2d15e6c"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1006.png": {
+          "bytes": 11417902,
+          "sha256": "f65368020790063b85c7cf026272e0ff7827f9d2e148483053664686669784d6"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1007.png": {
+          "bytes": 18577046,
+          "sha256": "2ab49c504efeffcde26271a644669a6c520642af8f42d0c9283fe55d4e4ffd23"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/E_Normal.1008.png": {
+          "bytes": 18531180,
+          "sha256": "4563f1790bf5d804d1ef25abc5f2ed4eb4328ad27180a73328d06468f5c1c88c"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1001.json": {
+          "bytes": 759,
+          "sha256": "4c16dd55216d01a39a63e1f4eacb6acceca72730fe10d240a26a19c72993df57"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1002.json": {
+          "bytes": 713,
+          "sha256": "6afcc41cfad8bf0cd264b1ec0970531d9c5d28dbf0b6e7b6a6663806977b947d"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1003.json": {
+          "bytes": 420,
+          "sha256": "fbd57e95d00d5824f748550bf571a36c5f80a32d1234bfc3b75148a35b346b71"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1004.json": {
+          "bytes": 421,
+          "sha256": "16941b59bab192d75bbad45e155038d0accd7051ca027ff552435bdbd4ca267e"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1005.json": {
+          "bytes": 70,
+          "sha256": "92efac320f6713f8f1abdd1c68385568eaff6c1c377f36ba6bc20dd0349f69d8"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1006.json": {
+          "bytes": 70,
+          "sha256": "f29c1c0cf598fbd75e0fb14a2f53521c1688cec909d9ae48e9f6d64ce617a5fc"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1007.json": {
+          "bytes": 76,
+          "sha256": "af7b58b86ba959307dd4e5821a359599ca05cb4d8fafda21a79b13174e231b7a"
+        },
+        "石龙圣龛/巨龙资产_E/贴图/重绘_UDIM/ID.1008.json": {
+          "bytes": 76,
+          "sha256": "a49e5dd86cf83c92df6e26ab3ea917a96f422ad0da45f3cb94e0e7b92f9b8c8d"
+        },
+        "石龙圣龛/巨龙资产_E/重绘版.blend": {
+          "bytes": 14395838,
+          "sha256": "1782fda18b0a318efaa6ee38791f33d4719969ff909d7163815fc1357538026f"
+        },
+        "石龙圣龛/巨龙资产_E/重绘网格_UDIM.fbx": {
+          "bytes": 21835356,
+          "sha256": "b016aa5aae8d1e5c856e22e9a10f6395e94936cd07769e7d5f875a8ff0c80a6a"
+        }
+      }
+    },
+    {
+      "id": "stills",
+      "name": "Night-Vigil-Stills-4K.zip",
+      "bytes": 218028842,
+      "sha256": "7116faca0833e5607fe6d9d0658ffcef1a0bc139811bb5057535754a0e8e224d",
+      "files": {
+        "石龙圣龛/E_神徽试映/成片/剧照/01_入殿_4K.png": {
+          "bytes": 35331722,
+          "sha256": "2cf43cab17707235fa142916ec739625f32460292c4c24bac8dc8529c9f9f30c"
+        },
+        "石龙圣龛/E_神徽试映/成片/剧照/02_闻声_4K.png": {
+          "bytes": 36576472,
+          "sha256": "92ba10ea25137db292d805cf2219caf1844c1a22c67963ccc588213d75587b9c"
+        },
+        "石龙圣龛/E_神徽试映/成片/剧照/03_守望_4K.png": {
+          "bytes": 38955892,
+          "sha256": "dfbb2fa76d4131139b0a31fcf94783d36180a3d97a06c3e48593f4b612a15a70"
+        },
+        "石龙圣龛/E_神徽试映/成片/剧照/04_合眸_4K.png": {
+          "bytes": 34661246,
+          "sha256": "19ea10becc0b3cabec9bc9267a0b6565453c674d7530a00cf04dcdfd4f771d54"
+        },
+        "石龙圣龛/E_神徽试映/成片/剧照/05_仰光_4K.png": {
+          "bytes": 34649156,
+          "sha256": "85754ad1bf344cb70444dfab00f79669003bb7a21e52b9922adf64cd3a991e1c"
+        },
+        "石龙圣龛/E_神徽试映/成片/剧照/06_归寂_4K.png": {
+          "bytes": 37853180,
+          "sha256": "c03f9c0bfd91841375f9b848bd41c41718dee0f2ef4ee056422513ae6bd96ece"
+        }
+      }
+    }
+  ]
+}

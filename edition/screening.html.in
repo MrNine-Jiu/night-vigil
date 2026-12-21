@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>守夜 · 神徽　｜　全片与4K 剧照</title>
+<style>
+:root{--ink:#f3ebe4;--paper:#161518;--brass:#dac295;--faint:#a79d99;--line:#3e393a;font-family:"Microsoft YaHei UI","PingFang SC",sans-serif;background:#111013;color:var(--ink);text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;align-items:center}button,input{font:inherit;font-size:13px;accent-color:var(--brass);cursor:pointer;touch-action:manipulation}a,button{color:inherit;transition:color .16s,background .16s}button{background:none;border:0;padding:9px 13px;border-radius:3px;white-space:nowrap}button:hover,button[aria-pressed=true]{color:#f0d5a4;background:#2e292a}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--brass);outline-offset:4px}button svg{width:19px;height:19px;display:block;fill:currentColor;stroke-linejoin:round}
+h1,h2,p{margin:0}h1{font:normal 27px/1.34 "Songti SC",SimSun,serif;letter-spacing:.16em}h1 b{color:var(--brass);font-weight:400}
+h1 small{color:#9d8f83;font-size:17px;margin:0 .36em}header,footer,.row,nav,.transport,.tabs{display:flex;align-items:center;gap:10px}header,footer{justify-content:space-between}header{padding:3px 0 15px;gap:13px}footer{padding:13px 0;color:#aa9f99;font-size:12px;line-height:1.65}
+.counter{font:12px ui-monospace,Consolas,monospace;letter-spacing:.06em;color:#cabaa7;font-variant-numeric:tabular-nums}nav{gap:5px}nav button{color:#b4aaa3;font-size:14px;padding:10px 16px}nav [aria-pressed=true]{box-shadow:inset 0 -2px var(--brass);border-radius:0;background:transparent}
+main{width:min(96%,1710px,calc((100dvh - 231px) * 16 / 9));min-width:min(96%,850px);margin:auto;padding:12px 0 0}
+figure{margin:0}.stage{width:100%;position:relative;aspect-ratio:16 / 9;overflow:hidden;background:#09090b;isolation:isolate;box-shadow:0 9px 32px #08080a45}
+[hidden]{display:none!important}video,.inspect{position:absolute;inset:0;width:100%;height:100%}
+video{display:block;object-fit:contain}
+#faceBar .tabs{width:100%;justify-content:space-evenly}#faceBar button{flex:1;padding-inline:3px}
+.inspect{background:#131216;display:grid;place-items:center;overflow:hidden}.inspect img{width:100%;height:100%;object-fit:contain;position:absolute}
+.row{justify-content:space-between;padding:11px 13px;min-height:60px;background:#1c1a1e;border:1px solid #2e2a2c;border-top:0;position:relative}
+.range{display:flex;flex:1;align-items:center;gap:15px}.transport,.tabs{gap:2px}.transport button{padding:8px}input[type=range]{appearance:none;height:22px;flex:1;min-width:40px;margin:0;background:transparent}input[type=range]::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,var(--brass) 0 var(--pos,0%),#51494b var(--pos,0%) 100%);border-radius:2px}input[type=range]::-webkit-slider-thumb{appearance:none;background:#f6e4c4;box-shadow:0 0 0 1px #dac29550;width:11px;height:11px;margin-top:-4px;border-radius:100%}.cliptext{color:#e1d3bc;font-size:13px}.left{display:flex;gap:16px;align-items:baseline}.left strong{color:var(--brass);font:normal 17px SimSun,serif;letter-spacing:.1em}a{text-decoration:none;border-bottom:1px solid #726353;color:#ceb996;padding-bottom:2px}a:hover{color:#fff2d7}.stage:fullscreen{background:#111013;width:100vw;height:100vh}.tools{display:flex;gap:5px;align-items:center}.wideonly{display:inline}.separator{height:16px;border-right:1px solid var(--line);margin:0 10px}
+@media(max-width:800px){main{min-width:0;width:100%;padding:7px 0}body{align-items:start}header{padding:16px 14px 14px;flex-wrap:wrap}h1{font-size:22px}nav button{padding:8px;font-size:13px}nav{gap:2px}.row{flex-wrap:wrap;padding:8px 7px;gap:6px;min-height:51px}footer{padding:14px;flex-wrap:wrap}.wideonly{display:none}.range{gap:8px}.transport button{padding:6px}.row button{font-size:12px}.tabs button{padding:7px 8px}.left{gap:9px}.left strong{font-size:15px}.separator{margin:0 3px}.counter{font-size:11px}.tools{gap:0}.tools button{padding:7px 6px}.cliptext{padding-left:8px}}
+@media(max-width:420px){h1{font-size:19px}header{gap:7px}nav button{padding:7px 6px}h1 small{margin:0 .12em}.counter{letter-spacing:0}.left span{display:block}.left{display:block}}
+.links{display:flex;align-items:center;gap:18px;flex-shrink:0}
+.chapters{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:9px 0 2px}
+.chapters button{border-radius:0;position:relative;padding:9px 5px 8px 6px;text-align:left;color:#b8afaa;letter-spacing:.08em;background:none;border-top:1px solid #443b39}
+.chapters button[aria-pressed=true]{color:#eed9b4;border-top-color:var(--brass);background:linear-gradient(#ceac6c14,transparent)}
+.chapters button:hover{color:var(--brass);background:#d3bc9613}
+.chapters span{opacity:.68;font-size:11px;font-family:Consolas,monospace;margin-right:10px}
+#pos{display:inline-block;min-width:37px;text-align:center}
+@media(max-width:800px){.chapters button{text-align:center;padding:7px 1px;font-size:12px}.chapters{margin:8px 9px}.chapters span{margin-right:5px}.links{gap:15px}footer{gap:13px}.left span{line-height:2.2}#pos{min-width:29px}}
+@media(max-width:370px){.chapters span{display:none}.range{width:1px}.row{gap:4px}.transport button{padding:5px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>守夜<small>⁕</small><b>神徽</b></h1>
+<nav aria-label="审片视图">
+<button type="button" data-view="film" aria-pressed="true">五镜全片</button>
+<button type="button" data-view="face" aria-pressed="false">4K 剧照</button>
+<button type="button" data-view="brooch" aria-pressed="false">发饰细节</button>
+</nav></header>
+<figure>
+<div class="stage" id="screening">
+<video id="clip" preload="auto" playsinline muted loop aria-label="守夜 · 神徽 15 秒无声短片" poster="../成片/剧照/01_入殿_4K.png" src="../成片/守夜_神徽_1080p.mp4"></video>
+<div class="inspect" id="compare" hidden><img id="now" alt="成片剧照"></div>
+<div class="inspect" id="inspect" hidden><img alt="金结的立体交织与紫晶" id="detail"></div>
+</div>
+<figcaption>
+<div id="filmBar" class="row">
+<div class="transport">
+<button id="back" title="上一帧（←）" aria-label="上一帧"><svg viewBox="0 0 24 24"><path d="M5 4h2v16H5zm14 0L8 12l11 8z"/></svg></button>
+<button id="play" title="播放或暂停（空格）" aria-label="播放或暂停"><svg viewBox="0 0 24 24"><path id="symbol" d="M6 3v18l15-9z"/></svg></button>
+<button id="next" title="下一帧（→）" aria-label="下一帧"><svg viewBox="0 0 24 24"><path d="M17 4h2v16h-2zM5 4l11 8L5 20z"/></svg></button>
+</div>
+<div class="range"><input aria-label="画格" id="time" type="range" min="0" max="359" step="1" value="0">
+<span class="counter" id="pos">F001</span></div>
+<div class="tools">
+<button type="button" id="speed" title="切换回放速度">1×</button>
+<button type="button" id="full" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 10V3h7v2H5v5zm11-7h7v7h-2V5h-5zM3 14h2v5h5v2H3zm16 0h2v7h-7v-2h5z"/></svg></button>
+</div>
+</div>
+<div id="chapters" class="chapters" aria-label="跳转镜头">
+<button data-cue="0" aria-pressed="true"><span>01</span>入殿</button><button data-cue="68"><span>02</span>闻声</button><button data-cue="123"><span>03</span>守望</button><button data-cue="200"><span>04</span>仰光</button><button data-cue="274"><span>05</span>归寂</button>
+</div>
+<div id="faceBar" class="row" hidden><div class="tabs"><button data-still="0" aria-pressed="true">入殿</button><button data-still="1" aria-pressed="false">闻声</button><button data-still="2" aria-pressed="false">守望</button><button data-still="3" aria-pressed="false">合眸</button><button data-still="4" aria-pressed="false">仰光</button><button data-still="5" aria-pressed="false">归寂</button></div></div>
+<div id="gemBar" class="row" hidden><span class="cliptext">香槟金 · 暮紫珐琅 · 紫晶</span><div class="tabs"><button data-detail="0" aria-pressed="true">正面</button><button data-detail="1" aria-pressed="false">侧看</button></div></div>
+</figcaption>
+</figure>
+<footer><div class="left"><strong id="label">入殿</strong><span id="note">15 秒　·　24 帧每秒　·　1080p　·　无声</span></div><div class="links"><a id="open" href="../成片/守夜_神徽_1080p.mp4" target="_blank" rel="noopener">1080p 全片</a><a id="uhd" href="../成片/守夜_神徽_4K.mp4" target="_blank" rel="noopener">4K 全片</a></div></footer>
+</main>
+<script>
+(()=>{
+'use strict';
+const $=s=>document.getElementById(s),all=s=>[...document.querySelectorAll(s)],on=(s,f)=>$(s).addEventListener('click',f);
+const v=$('clip'),cmp=$('compare'),range=$('time'),stage=$('screening');
+const film='../成片/守夜_神徽_1080p.mp4';
+const cue=[0,68,123,200,274],chapterNames=['入殿','闻声','守望','仰光','归寂'];
+let chapter=-1;
+const stills=['入殿','闻声','守望','合眸','仰光','归寂'],ids=[52,116,161,215,246,314];
+const details=['04_神徽_发饰细节.png','05_神徽_侧面细节.png'];
+let view='film',ff=0,side=0,frame=0,speed=1,videoOK=true;
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+function press(attr,val){all('['+attr+']').forEach(b=>b.setAttribute('aria-pressed',String(b.getAttribute(attr)===String(val))))}
+function explain(name,text,url,link){
+ $('label').textContent=name;$('note').textContent=text;
+ $('open').href=url;$('open').textContent=link
+}
+function paintStill(){
+ const name=stills[ff],src='../成片/剧照/0'+(ff+1)+'_'+name+'_4K.png';
+ $('now').src=src;$('now').alt=name+' · 4K 剧照';press('data-still',ff);
+ explain(name+' · F'+String(ids[ff]).padStart(3,'0'),'3840 × 2160　·　← → 切换剧照',src,'打开 4K 原图');
+}
+function paintGem(){
+ $('detail').src=details[side];$('detail').alt=side?'神徽侧面细节':'神徽正面细节';press('data-detail',side);
+ explain('神徽','六段金带交叠，紫晶与耳坠相映。',details[side],'打开细节图')
+}
+function nav(k){
+ view=k;press('data-view',k);
+ v.hidden=$('filmBar').hidden=$('chapters').hidden=$('uhd').hidden=k!=='film';cmp.hidden=$('faceBar').hidden=k!=='face';
+ $('inspect').hidden=$('gemBar').hidden=k!=='brooch';
+ if(k!=='film')v.pause();
+ if(k==='face')paintStill();
+ if(k==='brooch')paintGem();
+ if(k==='film'){explain(chapterNames[Math.max(0,chapter)],'15 秒　·　24 帧每秒　·　1080p　·　无声',film,'1080p 全片');tryPlay()}
+}
+all('[data-view]').forEach(b=>b.onclick=()=>nav(b.dataset.view));
+all('[data-still]').forEach(b=>b.onclick=()=>{ff=+b.dataset.still;paintStill()});
+all('[data-detail]').forEach(b=>b.onclick=()=>{side=+b.dataset.detail;paintGem()});
+
+function update(n){
+ frame=clamp(Math.round(n),0,359);range.value=frame;
+ $('pos').textContent='F'+String(1+frame).padStart(3,'0');range.style.setProperty('--pos',(100*frame/359)+'%');
+ let seq=frame<68?0:frame<123?1:frame<200?2:frame<274?3:4;
+ if(seq!==chapter){chapter=seq;press('data-cue',cue[seq]);if(view==='film')$('label').textContent=chapterNames[seq]}
+ range.setAttribute('aria-valuetext',chapterNames[seq]+'，第'+(frame+1)+'帧')
+}
+function tick(_now,info){
+ if(!v.paused&&!v.seeking)update(info.mediaTime*24);
+ v.requestVideoFrameCallback(tick)
+}
+if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(tick);
+else v.addEventListener('timeupdate',()=>{if(!v.paused)update(Math.floor(v.currentTime*24+.0001))});
+function seek(f){
+ v.pause();update(f);
+ if(videoOK){try{v.currentTime=(frame+.32)/24}catch{}}
+}
+range.oninput=()=>seek(+range.value);
+all('[data-cue]').forEach(b=>b.onclick=()=>{const paused=v.paused;seek(+b.dataset.cue);if(!paused)tryPlay()});
+on('back',()=>seek(frame-1));on('next',()=>seek(frame+1));
+function icon(){$('symbol').setAttribute('d',v.paused?'M6 3v18l15-9z':'M5 4h5v16H5zm9 0h5v16h-5z')}
+function tryPlay(){if(videoOK)v.play().catch(icon)}
+function toggle(){if(v.paused)tryPlay();else v.pause()}
+v.addEventListener('play',icon);v.addEventListener('pause',icon);
+v.addEventListener('error',()=>{videoOK=false;$('note').textContent='请点右侧链接，用本地播放器播放。';icon()});
+on('play',toggle);v.onclick=toggle;
+on('speed',()=>{speed=speed===1?.5:speed===.5?.25:1;v.playbackRate=speed;$('speed').textContent=speed+'×'});
+function full(){if(document.fullscreenElement)document.exitFullscreen();else stage.requestFullscreen?.()}
+on('full',full);
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return;
+ const dir=e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0;
+ if(view==='film'){
+  if(e.code==='Space'){e.preventDefault();toggle()}
+  else if(dir){e.preventDefault();seek(frame+dir)}
+  else if(e.key==='Home'||e.key==='End'){e.preventDefault();seek(e.key==='Home'?0:359)}
+  else if(e.key==='f'||e.key==='F')full()
+ }else if(view==='face'&&dir){e.preventDefault();ff=(ff+dir+6)%6;paintStill()}
+ else if(view==='brooch'&&dir){e.preventDefault();side=1-side;paintGem()}
+});
+update(0);nav(location.hash==='#face'?'face':location.hash==='#brooch'?'brooch':'film');
+})();
+</script>
+</body></html>
