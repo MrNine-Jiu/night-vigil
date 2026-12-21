@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
+*.blend[0-9]*
+*.part
+*.tmp
+*.log
+/downloads/
+/Night-Vigil/
+/renders/
