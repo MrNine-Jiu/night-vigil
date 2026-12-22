@@ -22,67 +22,100 @@
 
 <a id="film"></a>
 
-一束冷光越过高窗，落在王座旁的银发上。巨龙俯下头。她合上眼睛，再抬眼时，发间的金结亮了一瞬。
+## 王座前的 15 秒
 
-<details>
-<summary><strong>展开 15 秒动态预览</strong>　·　832 × 468　·　12 fps</summary>
+第一遍，跟着烛光走上台阶。再看一遍，留意巨龙的前爪。它俯身靠近她时，爪尖始终扣在石台边。
+
 <p align="center">
-  <img src="docs/film.webp" width="100%" alt="从入殿到归寂的五镜动态预览">
+  <a href="docs/Night-Vigil-720p.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="docs/frames/threshold.jpg">
+      <img src="docs/film.webp" width="100%" alt="《守夜 · 神徽》全片预览。镜头越过石柱，巨龙低首，龙娘合眸又抬眼，最后退回烛光中的王座全景。点击查看 720p 版本。">
+    </picture>
+  </a>
 </p>
-</details>
+<p align="center"><em>15 秒循环 · 12 fps 预览</em> · <a href="docs/Night-Vigil-720p.mp4">720p MP4</a></p>
 
 <a id="shots"></a>
 
 ## 五个镜头
 
 <p align="center">
-  <a href="docs/frames/threshold.jpg"><img src="docs/frames/threshold.jpg" width="49%" alt="石柱后方，殿内深处的烛光与王座"></a>
-  <a href="docs/frames/light.jpg"><img src="docs/frames/light.jpg" width="49%" alt="龙娘抬眸，金色神徽与紫晶映着窗光"></a>
+  <a href="docs/frames/threshold.jpg"><picture><source media="(max-width: 900px)" srcset="docs/frames/threshold.jpg" width="1280"><img src="docs/frames/threshold.jpg" width="49%" alt="01 入殿。石柱遮住画面左侧，几簇烛火沿台阶通向王座。"></picture></a>
+  <a href="docs/frames/listening.jpg"><picture><source media="(max-width: 900px)" srcset="docs/frames/listening.jpg" width="1280"><img src="docs/frames/listening.jpg" width="49%" alt="02 闻声。龙娘侧目，银发和双角映在暗红色的椅背前。"></picture></a>
 </p>
 
-[入殿](docs/frames/threshold.jpg) · [闻声](docs/frames/listening.jpg) · [守望](docs/frames/sentinel.jpg) · [合眸](docs/frames/stillness.jpg) / [仰光](docs/frames/light.jpg) · [归寂](docs/frames/vigil.jpg)
+**[01　入殿 · 第 52 帧](docs/frames/threshold.jpg)**　石柱挡住了半个龙身。沿着几簇烛火往上看，一袭白裙从王座铺到台阶边。
 
-[**制作手记**](docs/production.md) · [结构图](docs/design/plan.jpg) · [镜头表](docs/shots.txt) · [后期脚本](post/finish.py)
+**[02　闻声 · 第 116 帧](docs/frames/listening.jpg)**　镜头切近，殿里的高窗退到画外。她微微侧目，一缕银发掠过眼角。
+
+<p align="center">
+  <a href="docs/frames/sentinel.jpg"><img src="docs/frames/sentinel.jpg" width="100%" alt="03 守望。巨龙的前爪扣在石台边，双翼沿着尖拱展开，龙娘抬眼望向它。"></a>
+</p>
+
+**[03　守望 · 第 161 帧](docs/frames/sentinel.jpg)**　巨龙在尖拱旁低下头。顺着它弯下的长颈看过去，恰好迎上她的目光。
+
+<p align="center">
+  <a href="docs/frames/light.jpg"><picture><source media="(max-width: 900px)" srcset="docs/frames/light.jpg" width="1920"><img src="docs/frames/light.jpg" width="49%" alt="04 仰光。龙娘睁开眼，右侧的金色神徽映着窗光。"></picture></a>
+  <a href="docs/frames/vigil.jpg"><picture><source media="(max-width: 900px)" srcset="docs/frames/vigil.jpg" width="1920"><img src="docs/frames/vigil.jpg" width="49%" alt="05 归寂。镜头拉远，巨龙与王座回到烛台和高窗之间。"></picture></a>
+</p>
+
+**[04　仰光 · 第 246 帧](docs/frames/light.jpg)**　从[合眸的第 215 帧](docs/frames/stillness.jpg)到这一眼，只隔了 31 帧。窗光落在她发间，照亮了绕着紫晶的六段金带。
+
+**[05　归寂 · 第 314 帧](docs/frames/vigil.jpg)**　镜头又退到台阶前。对照开场，石柱已经退到画面边缘，露出了左侧一整排烛火。
+
+[镜头表](docs/shots.txt) · [结构图](docs/design/plan.jpg) · [神徽](docs/design/crown.jpg) · [制作手记](docs/production.md)
 
 <a id="project"></a>
 
 ## 成片和工程
 
-想查看灯光、动作和运镜，直接打开 [五镜主工程](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil.blend) 即可。Blender 5.3.1 工程包含 46 张内嵌图像、两套绑定与 80,798 条毛发曲线。时间轴从 1 到 360 帧，默认停在第 116 帧。按 Shift + ← 回到开头，按空格播放。
+### 看正片，留一张剧照
 
-| 下载 | 内容 | 大小 |
-| --- | --- | ---: |
-| [4K](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-4K.mp4) / [1080p](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-1080p.mp4) | H.264，Rec.709，全片无声 | 111 / 44 MiB |
-| [六张 4K 剧照](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Stills-4K.zip) | 原始 PNG，含合眸与抬眼两个瞬间 | 208 MiB |
-| [五镜主工程](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil.blend) | 角色、巨龙、王座厅、镜头、灯光与动画 | 418 MiB |
-| [王座厅与后期](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Scene.zip) | 场景白模、结构图册、建筑部件、本地审片页与调色代码 | 144 MiB |
-| [龙娘](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Heroine.zip) | 人物设定、独立站姿、神徽发饰、FBX 和贴图 | 285 MiB |
-| [银发 Groom](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Groom.zip) | 坐姿动画、纯曲线、导模与发流 | 354 MiB |
-| [守夜巨龙](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Dragon.zip) | 造型、136 骨绑定、16 秒独立循环和分件设计 | 262 MiB |
-| [巨龙重绘](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-UDIM.zip) | 重绘工程、UV 线框、分区遮罩及 1001–1008 贴图 | 345 MiB |
+[**4K · 111 MiB**](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-4K.mp4) · [**1080p · 44 MiB**](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-1080p.mp4)　两版正片均为无声 MP4，24 fps，H.264 编码，Rec.709 色彩空间。
 
-[轻量预览 MP4](docs/Night-Vigil-720p.mp4)　·　[全部下载](https://github.com/MrNine-Jiu/night-vigil/releases/tag/v1.0.0)　·　[SHA-256 校验表](SHA256SUMS.txt)
+[**六张 4K 剧照 · 208 MiB**](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Stills-4K.zip)　五个镜头各选一帧，另附合眸时的特写。六张均为原始 PNG。
+
+### 在 Blender 里看运镜
+
+**[五镜主工程 · 418 MiB](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil.blend)**　用 Blender 5.3.1 打开，画面停在「闻声」的第 116 帧。鼠标移到时间轴上，按 <kbd>Shift</kbd> + <kbd>←</kbd> 回到开头，再按 <kbd>空格</kbd> 播放全部 360 帧。
+
+工程已内嵌 46 张图像，包含龙娘与巨龙的两套绑定、80,798 条毛发曲线、王座厅、灯光和相机。想重新出片，可以对照[渲染设置](docs/production.md#重现银发与光影)和[后期脚本](post/finish.py)。
+
+### 分开下载角色与场景
+
+- **[龙娘 · 285 MiB](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Heroine.zip)**　人物设定、独立站姿、神徽发饰、FBX 和贴图。
+- **[银发 Groom · 354 MiB](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Groom.zip)**　坐姿动画、毛发曲线、发流和导模。
+- **[守夜巨龙 · 262 MiB](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Dragon.zip)**　分件设计、独立造型、136 根骨骼和 16 秒循环动作。
+- **[巨龙重绘 · 345 MiB](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-UDIM.zip)**　重绘工程、UV 线框、分区遮罩和 1001–1008 号 UDIM 贴图。
+- **[王座厅与后期 · 144 MiB](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Scene.zip)**　场景白模、建筑部件、结构图册、审片页和调色代码。
+
+[全部下载](https://github.com/MrNine-Jiu/night-vigil/releases/tag/v1.0.0) · [校验表](SHA256SUMS.txt) · [文件清单](manifest.json)
 
 <a id="restore"></a>
 
 ## 还原完整项目
 
-公开版包含两种分辨率的完整无声正片。ProRes 剪辑母版仅作本地存档。
-
-在仓库根目录用 Python 3.9 或更高版本运行以下命令。脚本只使用标准库，按[文件清单](manifest.json)下载正式发行附件并校验每个文件。完整项目共 179 个文件，约 2.15 GiB。
+[下载仓库 ZIP](https://github.com/MrNine-Jiu/night-vigil/archive/refs/heads/main.zip) 并解压，在 `restore.py` 所在目录运行下面的命令。需要 Python 3.9 或更新版本，无需安装额外依赖。
 
 ```shell
 python restore.py
 ```
 
-完成后打开 `Night-Vigil/README.md`。如果只需要部分内容，可以挑选分组。
+脚本会下载并校验 9 个分包，解压后共 179 个文件，约 2.15 GiB。打开 `Night-Vigil/README.md` 即可找到工程和素材。遇到与清单不符的已有文件，脚本会停止并保留你的改动。
 
-```shell
-python restore.py --only main
-python restore.py --only scene hd stills
-python restore.py --only dragon udim
-```
+### 逐帧看她抬眼
 
-第二条命令会备齐本地审片页、1080p 全片、剧照和发饰细节，页面在 `Night-Vigil/石龙圣龛/E_神徽试映/预览/`。4K 全片可另行下载。
+只想看动作细节，运行 `python restore.py --only scene hd stills` 就能备齐审片页、1080p 正片和六张剧照。
 
-用 `python restore.py --list` 查看所有分组。已手动下载附件时，将它们放在 `downloads` 目录，用 `python restore.py --local downloads` 离线组装。运行 `python restore.py --verify` 可复核完整目录。脚本会跳过校验通过的文件，遇到已有内容与清单不符时会停止，保留手动改动。
+打开 `Night-Vigil/石龙圣龛/E_神徽试映/预览/` 下的 `守夜_动态与眉眼对照.html`，选择 **04 仰光**。用 <kbd>←</kbd> <kbd>→</kbd> 逐帧查看第 215 到 246 帧，按 <kbd>空格</kbd> 播放或暂停。切到「发饰细节」，可以从正面和侧面看神徽的金带如何交叠。
+
+### 按需下载与校验
+
+- `python restore.py --list` 查看各分包的名称和大小。
+- `python restore.py --only main` 只取五镜主工程。
+- `python restore.py --only dragon udim` 下载巨龙和重绘素材。
+- `python restore.py --local downloads` 用放在 `downloads` 目录里的发行附件离线组装。
+- `python restore.py --verify` 核对完整项目中的文件。
+
+公开版包含两种分辨率的无声正片，ProRes 剪辑母版仅作本地存档。
