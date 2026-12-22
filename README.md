@@ -6,16 +6,21 @@
     </picture>
   </a>
 </p>
-
 <h1 align="center">守夜 · 神徽</h1>
-<p align="center"><em>Night&nbsp;Vigil</em>&nbsp; · &nbsp;Blender&nbsp;5.3.1<br>4K&nbsp;UHD &nbsp;·&nbsp; 24&nbsp;fps &nbsp;·&nbsp; 15&nbsp;秒 &nbsp;·&nbsp; 无声</p>
-
+<p align="center"><strong>循着烛光，走近巨龙守候的王座。</strong><br><em>日式半写实 × 哥特幻想 · Night Vigil</em></p>
 <p align="center">
-  <a href="https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-4K.mp4"><strong>4K 正片</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-1080p.mp4">1080p</a> &nbsp;·&nbsp;
-  <a href="https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil.blend">主工程</a> &nbsp;·&nbsp;
-  <a href="https://github.com/MrNine-Jiu/night-vigil/releases/tag/v1.0.0">全部下载</a>
+  <strong><a href="https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-4K.mp4">下载 4K</a></strong> · <a href="https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-1080p.mp4">下载 1080p</a> · <a href="https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil.blend">下载工程</a><br>
+  15 秒 · 5 个镜头 · 24 fps · 全片无声
 </p>
+<p align="center">
+  <img src="docs/media/tools.svg" alt="Blender 5.3.1 · Cycles 4K · Tripo Smart Mesh">
+  <img src="docs/media/formats.svg" alt="Python 3.12 · FFmpeg H.264 · OpenCV 5.1.0">
+</p>
+<p align="center"><a href="#film">短片</a> · <a href="#shots">分镜</a> · <a href="docs/production.md">制作手记</a> · <a href="#project">下载</a> · <a href="#restore">还原工程</a></p>
+
+---
+
+<a id="film"></a>
 
 一束冷光越过高窗，落在王座旁的银发上。巨龙俯下头。她合上眼睛，再抬眼时，发间的金结亮了一瞬。
 
@@ -25,6 +30,8 @@
   <img src="docs/film.webp" width="100%" alt="从入殿到归寂的五镜动态预览">
 </p>
 </details>
+
+<a id="shots"></a>
 
 ## 五个镜头
 
@@ -36,6 +43,8 @@
 [入殿](docs/frames/threshold.jpg) · [闻声](docs/frames/listening.jpg) · [守望](docs/frames/sentinel.jpg) · [合眸](docs/frames/stillness.jpg) / [仰光](docs/frames/light.jpg) · [归寂](docs/frames/vigil.jpg)
 
 [**制作手记**](docs/production.md) · [结构图](docs/design/plan.jpg) · [镜头表](docs/shots.txt) · [后期脚本](post/finish.py)
+
+<a id="project"></a>
 
 ## 成片和工程
 
@@ -52,7 +61,9 @@
 | [守夜巨龙](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-Dragon.zip) | 造型、136 骨绑定、16 秒独立循环和分件设计 | 262 MiB |
 | [巨龙重绘](https://github.com/MrNine-Jiu/night-vigil/releases/download/v1.0.0/Night-Vigil-UDIM.zip) | 重绘工程、UV 线框、分区遮罩及 1001–1008 贴图 | 345 MiB |
 
-[轻量预览 MP4](docs/Night-Vigil-720p.mp4)　·　[SHA-256 校验表](SHA256SUMS.txt)
+[轻量预览 MP4](docs/Night-Vigil-720p.mp4)　·　[全部下载](https://github.com/MrNine-Jiu/night-vigil/releases/tag/v1.0.0)　·　[SHA-256 校验表](SHA256SUMS.txt)
+
+<a id="restore"></a>
 
 ## 还原完整项目
 
